@@ -1970,6 +1970,7 @@ $commandHelp = @{
     'CMD_DS' = @('E_ bloklarindan sembol ve adet listesi olusturur.', 'E_ isimli elektrik bloklari; tum sistemler')
     'CMD_DT' = @('Tava guzergahi, genisligi ve kotuna gore tava ve donus elemanlarini cizer.', 'Kuvvetli akim ve zayif akim kablo tavalari')
     'CMD_DTM' = @('Tava uzunluklarini ve donus elemanlarinin adetlerini hesaplar.', 'Kablo tavalari')
+    'CMD_DGL' = @('Pano adini attribute alanindan okur ve E_LINYE bloklarini otomatik veya tiklanan noktalara yerlestirir. Ayni pano ve harfte son numaradan devam eder.', 'Priz, UPS ve aydinlatma linye etiketleri')
     'CMD_DB' = @('Secilen alandaki dinamik bloklarin gorunurluk, tip, olcu, konum ve yon parametrelerini yeniler. Yedekle, aktarmadan once her referansin degerlerini saklar; Onar bu degerleri geri uygular.', 'Dinamik bloklar; kilitli layer ve XREF haric')
     'CMD_DPP' = @('Modelde secilen layerlardaki dikdortgen cerceveleri bloklar dahil bulur ve secilen sayfa ayariyla ayri PDF dosyalarina yazar.', 'PDF ve pafta ciktisi')
     'CMD_DTT' = @('Tava etiketlerini olusturur; tekrar calistirildiginda secilen tavalardaki mevcut etiketlerin yerlerini kaydirip duzenler.', 'Kablo tavalari ve tava etiketleri')
@@ -2245,7 +2246,7 @@ function Get-RowSection {
             return 'DW / DR Tol'
         }
         'KOMUTLAR' {
-            if ($key -in @('CMD_DG','CMD_DGT','CMD_DN','CMD_DK','CMD_DP','CMD_DD','CMD_DR')) { return 'Komut Adlari 1' }
+            if ($key -in @('CMD_DG','CMD_DGL','CMD_DGT','CMD_DN','CMD_DK','CMD_DP','CMD_DD','CMD_DR')) { return 'Komut Adlari 1' }
             return 'Komut Adlari 2'
         }
         'PLAN' { return 'PLAN Ayarlari' }
